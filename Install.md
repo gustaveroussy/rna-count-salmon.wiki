@@ -45,4 +45,4 @@ git clone https://github.com/gustaveroussy/rna-count-salmon.git
 
 ---
 
-Everything is installed. Please, see the next page about [configurations](https://github.com/tdayris/rna-count-salmon/wiki/Configuration) before running. You can also see our [test](https://github.com/tdayris/rna-count-salmon/wiki/Tests) page if you want to test the [rna-count-salmon](https://github.com/tdayris/rna-count-salmon) pipeline.
+Everything is installed. Please, see the next page about [configurations](https://github.com/gustaveroussy/rna-count-salmon/wiki/Configuration) before running. You can also see our [test](https://github.com/gustaveroussy/rna-count-salmon/wiki/Testing) page if you want to test the [rna-count-salmon](https://github.com/tdayris/rna-count-salmon) pipeline.

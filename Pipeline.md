@@ -2,6 +2,8 @@
 
 This workflows takes fastq files, genome sequences and annotations as input, and returns abundance estimates along side with optional quality metrics.
 
+If you use this pipeline, cite them all, please!
+
 ## FastQC
 
 [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) stands for FastQ Quality Control. There is no publication associated with this tool, however, it remains an inescapable classic in bioinformatics.
@@ -24,7 +26,7 @@ Citation:
 [Salmon](https://salmon.readthedocs.io/) is a tool for transcript quantification from RNA-seq data. It uses pseudo-mapping to compute quantification estimates on transcripts.
 
 Citation:
-* Patro, Rob, et al. “Salmon provides fast and bias-aware quantification of transcript expression.” Nature Methods (2017). 
+* Patro, Rob, et al. “Salmon provides fast and bias-aware quantification of transcript expression.” Nature Methods (2017).
 
 ## Snakemake
 

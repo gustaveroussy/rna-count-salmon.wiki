@@ -40,7 +40,7 @@ In addition to the previous arguments, one might want to use this pipeline on a 
 snakemake --cluster " qsub -l walltime=00:{resources.time_min}:00,nodes=1:ppn={threads},mem={resources.mem_mb}mb -V " --use-conda --singularity --reason --printshellcmds --jobs 20  --restart-times 3
 ```
 
-## PBS Torque
+## Slurm
 
 In addition to the previous arguments, one might want to use this pipeline on a Slurm cluster.
 
